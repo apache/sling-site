@@ -285,10 +285,7 @@ OSGi injection can be filtered:
 	    @OSGiService
 	    private PrintWriter out;
 	 
-	    @OSGiInjector(name="log")
-	    private Logger logger;
-	 
-	    @OsgiInjector(filter="paths=/bin/something")
+	    @OSGiService(filter="sling.servlet.paths=/bin/something")
 	    private List<Servlet> servlets;
 	}
 
@@ -299,7 +296,7 @@ Lists and arrays are supported by some injectors. For the details look at the ta
 	@Model(adaptables=Resource.class)
 	public class MyModel {
 	 
-	    @OsgiService
+	    @OSGiService
 	    private List<Servlet> servlets;
 	}
 
