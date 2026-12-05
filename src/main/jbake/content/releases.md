@@ -6,6 +6,10 @@ tableOfContents=false
 ~~~~~~
 This is a list of all our releases, available from our [downloads](/downloads.cgi) page.
 
+## December 2026
+
+* Engine 3.0.6 (5th)
+
 ## November 2026
 
 * API 3.0.4 (30th)
