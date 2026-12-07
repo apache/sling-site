@@ -8,6 +8,7 @@ This is a list of all our releases, available from our [downloads](/downloads.cg
 
 ## December 2026
 
+* I18N Support 2.6.8 (7th)
 * Engine 3.0.6 (5th)
 
 ## November 2026
