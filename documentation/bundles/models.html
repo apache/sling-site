@@ -347,10 +347,7 @@ public class MyModel {
     @OSGiService
     private PrintWriter out;
  
-    @OSGiInjector(name=&quot;log&quot;)
-    private Logger logger;
- 
-    @OsgiInjector(filter=&quot;paths=/bin/something&quot;)
+    @OSGiService(filter=&quot;sling.servlet.paths=/bin/something&quot;)
     private List&lt;Servlet&gt; servlets;
 }
 </code></pre>
@@ -359,7 +356,7 @@ public class MyModel {
 <pre><code><!-- TODO syntax marker (::java) disabled -->@Model(adaptables=Resource.class)
 public class MyModel {
  
-    @OsgiService
+    @OSGiService
     private List&lt;Servlet&gt; servlets;
 }
 </code></pre>
@@ -705,7 +702,7 @@ public class MyModel implements MyService {
                             content/documentation/bundles/models.md
                         </a>
                     </div>                    <div class="revisionInfo">
-                        Last modified by <span class="author">Konrad Windszus</span> on <span class="comment">2025-11-20</span>
+                        Last modified by <span class="author">Konrad Windszus</span> on <span class="comment">2026-12-04</span>
                     </div><p>
                         Apache Sling, Sling, Apache, the ASF logo, and the Apache Sling project
     logo are trademarks of The Apache Software Foundation. All other marks mentioned 
