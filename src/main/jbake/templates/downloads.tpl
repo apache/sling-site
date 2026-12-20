@@ -113,7 +113,7 @@ def bundles=[
   "Discovery Commons|org.apache.sling.discovery.commons|1.1.0|Y|jar",
   "Discovery Base|org.apache.sling.discovery.base|2.1.0|Y|jar",
   "Discovery Oak|org.apache.sling.discovery.oak|1.2.48|Y|jar",
-  "Discovery Standalone|org.apache.sling.discovery.standalone|1.0.4|Y|jar",
+  "Discovery Standalone|org.apache.sling.discovery.standalone|1.0.6|Y|jar",
   "Discovery Support|org.apache.sling.discovery.support|1.0.8|Y|jar",
   "Distributed Event Admin|org.apache.sling.event.dea|1.1.6|Y|jar",
   "Distribution API|org.apache.sling.distribution.api|0.7.2|Y|jar",
