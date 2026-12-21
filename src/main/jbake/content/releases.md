@@ -8,6 +8,7 @@ This is a list of all our releases, available from our [downloads](/downloads.cg
 
 ## December 2026
 
+* Resource Resolver 2.0.10 (21th)
 * Discovery Standalone Implementation 1.0.6 (20th)
 * Servlets Resolver 3.0.12 (11th)
 * I18N Support 2.6.8 (7th)
